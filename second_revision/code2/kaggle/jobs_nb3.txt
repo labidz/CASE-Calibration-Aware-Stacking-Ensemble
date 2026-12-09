@@ -1,0 +1,39 @@
+# Encoding sensitivity (one-hot / native) and extra subsample draws; heaviest first
+CASE_SUBSEED=1 $PY run_bench.py --datasets satimage --protocol A --repeats 1 --tag extdraw1 >> $L/DRAW1_satimage.log 2>&1
+CASE_SUBSEED=2 $PY run_bench.py --datasets satimage --protocol A --repeats 1 --tag extdraw2 >> $L/DRAW2_satimage.log 2>&1
+CASE_SUBSEED=3 $PY run_bench.py --datasets satimage --protocol A --repeats 1 --tag extdraw3 >> $L/DRAW3_satimage.log 2>&1
+CASE_SUBSEED=4 $PY run_bench.py --datasets satimage --protocol A --repeats 1 --tag extdraw4 >> $L/DRAW4_satimage.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=native $PY run_bench.py --datasets splice --protocol A --repeats 2 --tag encnative_ext >> $L/ENC_native_splice.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=native $PY run_bench.py --datasets adult --protocol A --repeats 2 --tag encnative_ext >> $L/ENC_native_adult.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=native $PY run_bench.py --datasets churn --protocol A --repeats 2 --tag encnative_ext >> $L/ENC_native_churn.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=onehot $PY run_bench.py --datasets splice --protocol A --repeats 2 --tag enconehot_ext >> $L/ENC_onehot_splice.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=onehot $PY run_bench.py --datasets adult --protocol A --repeats 2 --tag enconehot_ext >> $L/ENC_onehot_adult.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=onehot $PY run_bench.py --datasets churn --protocol A --repeats 2 --tag enconehot_ext >> $L/ENC_onehot_churn.log 2>&1
+CASE_SUBSEED=1 $PY run_bench.py --datasets page_blocks --protocol A --repeats 1 --tag extdraw1 >> $L/DRAW1_page_blocks.log 2>&1
+CASE_SUBSEED=1 $PY run_bench.py --datasets phoneme --protocol A --repeats 1 --tag extdraw1 >> $L/DRAW1_phoneme.log 2>&1
+CASE_SUBSEED=1 $PY run_bench.py --datasets adult --protocol A --repeats 1 --tag extdraw1 >> $L/DRAW1_adult.log 2>&1
+CASE_SUBSEED=1 $PY run_bench.py --datasets magic --protocol A --repeats 1 --tag extdraw1 >> $L/DRAW1_magic.log 2>&1
+CASE_SUBSEED=2 $PY run_bench.py --datasets page_blocks --protocol A --repeats 1 --tag extdraw2 >> $L/DRAW2_page_blocks.log 2>&1
+CASE_SUBSEED=2 $PY run_bench.py --datasets phoneme --protocol A --repeats 1 --tag extdraw2 >> $L/DRAW2_phoneme.log 2>&1
+CASE_SUBSEED=2 $PY run_bench.py --datasets adult --protocol A --repeats 1 --tag extdraw2 >> $L/DRAW2_adult.log 2>&1
+CASE_SUBSEED=2 $PY run_bench.py --datasets magic --protocol A --repeats 1 --tag extdraw2 >> $L/DRAW2_magic.log 2>&1
+CASE_SUBSEED=3 $PY run_bench.py --datasets page_blocks --protocol A --repeats 1 --tag extdraw3 >> $L/DRAW3_page_blocks.log 2>&1
+CASE_SUBSEED=3 $PY run_bench.py --datasets phoneme --protocol A --repeats 1 --tag extdraw3 >> $L/DRAW3_phoneme.log 2>&1
+CASE_SUBSEED=3 $PY run_bench.py --datasets adult --protocol A --repeats 1 --tag extdraw3 >> $L/DRAW3_adult.log 2>&1
+CASE_SUBSEED=3 $PY run_bench.py --datasets magic --protocol A --repeats 1 --tag extdraw3 >> $L/DRAW3_magic.log 2>&1
+CASE_SUBSEED=4 $PY run_bench.py --datasets page_blocks --protocol A --repeats 1 --tag extdraw4 >> $L/DRAW4_page_blocks.log 2>&1
+CASE_SUBSEED=4 $PY run_bench.py --datasets phoneme --protocol A --repeats 1 --tag extdraw4 >> $L/DRAW4_phoneme.log 2>&1
+CASE_SUBSEED=4 $PY run_bench.py --datasets adult --protocol A --repeats 1 --tag extdraw4 >> $L/DRAW4_adult.log 2>&1
+CASE_SUBSEED=4 $PY run_bench.py --datasets magic --protocol A --repeats 1 --tag extdraw4 >> $L/DRAW4_magic.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=native $PY run_bench.py --datasets kr_vs_kp --protocol A --repeats 2 --tag encnative_ext >> $L/ENC_native_kr_vs_kp.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=native $PY run_bench.py --datasets hypothyroid --protocol A --repeats 2 --tag encnative_ext >> $L/ENC_native_hypothyroid.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=native $PY run_bench.py --datasets contraceptive_method --protocol A --repeats 2 --tag encnative_ext >> $L/ENC_native_contraceptive_method.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=onehot $PY run_bench.py --datasets kr_vs_kp --protocol A --repeats 2 --tag enconehot_ext >> $L/ENC_onehot_kr_vs_kp.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=onehot $PY run_bench.py --datasets hypothyroid --protocol A --repeats 2 --tag enconehot_ext >> $L/ENC_onehot_hypothyroid.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=onehot $PY run_bench.py --datasets contraceptive_method --protocol A --repeats 2 --tag enconehot_ext >> $L/ENC_onehot_contraceptive_method.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=native $PY run_bench.py --datasets German --protocol A --repeats 5 --tag encnative_core >> $L/ENC_native_German.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=native $PY run_bench.py --datasets Horse --protocol A --repeats 5 --tag encnative_core >> $L/ENC_native_Horse.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=native $PY run_bench.py --datasets Heart --protocol A --repeats 5 --tag encnative_core >> $L/ENC_native_Heart.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=onehot $PY run_bench.py --datasets German --protocol A --repeats 5 --tag enconehot_core >> $L/ENC_onehot_German.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=onehot $PY run_bench.py --datasets Horse --protocol A --repeats 5 --tag enconehot_core >> $L/ENC_onehot_Horse.log 2>&1
+CASE_MODELS="LR SVM RF XGBoost LightGBM CatBoost" CASE_TREE_ENC=onehot $PY run_bench.py --datasets Heart --protocol A --repeats 5 --tag enconehot_core >> $L/ENC_onehot_Heart.log 2>&1

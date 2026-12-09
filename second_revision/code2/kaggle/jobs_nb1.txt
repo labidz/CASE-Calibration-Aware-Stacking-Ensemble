@@ -1,0 +1,23 @@
+# Extended-suite nested tuning (3 outer folds) and learning curves; heaviest first
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets mfeat_fourier >> $L/C3_mfeat_fourier.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets satimage >> $L/C3_satimage.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets splice >> $L/C3_splice.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets spambase >> $L/C3_spambase.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets page_blocks >> $L/C3_page_blocks.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets segmentation >> $L/C3_segmentation.log 2>&1
+$PY run_lcurve.py --reps 3 --datasets satimage >> $L/LC_satimage.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets churn >> $L/C3_churn.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets phoneme >> $L/C3_phoneme.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets adult >> $L/C3_adult.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets magic >> $L/C3_magic.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets hypothyroid >> $L/C3_hypothyroid.log 2>&1
+$PY run_clean_hpo.py --suite ext --n-outer 3 --datasets kr_vs_kp >> $L/C3_kr_vs_kp.log 2>&1
+$PY run_lcurve.py --reps 3 --datasets page_blocks >> $L/LC_page_blocks.log 2>&1
+$PY run_lcurve.py --reps 3 --datasets adult >> $L/LC_adult.log 2>&1
+$PY run_lcurve.py --reps 3 --datasets magic >> $L/LC_magic.log 2>&1
+$PY run_lcurve.py --reps 3 --datasets spambase >> $L/LC_spambase.log 2>&1
+$PY run_lcurve.py --reps 3 --datasets splice >> $L/LC_splice.log 2>&1
+$PY run_lcurve.py --reps 3 --datasets phoneme >> $L/LC_phoneme.log 2>&1
+$PY run_lcurve.py --reps 3 --datasets churn >> $L/LC_churn.log 2>&1
+$PY run_lcurve.py --reps 3 --datasets hypothyroid >> $L/LC_hypothyroid.log 2>&1
+$PY run_lcurve.py --reps 3 --datasets kr_vs_kp >> $L/LC_kr_vs_kp.log 2>&1

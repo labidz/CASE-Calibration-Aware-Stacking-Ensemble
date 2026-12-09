@@ -1,0 +1,41 @@
+# AutoGluon budgets on the first five outer folds, one core per fit; 300-s runs first
+$PYAG run_automl.py --method AutoGluon --time-limit 300 --num-cpus 1 --folds 5 --tag _medium300 --datasets German >> $L/AG300_German.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 300 --num-cpus 1 --folds 5 --tag _medium300 --datasets Pima >> $L/AG300_Pima.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 300 --num-cpus 1 --folds 5 --tag _medium300 --datasets WDBC >> $L/AG300_WDBC.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 300 --num-cpus 1 --folds 5 --tag _medium300 --datasets Ionosphere >> $L/AG300_Ionosphere.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 300 --num-cpus 1 --folds 5 --tag _medium300 --datasets Sonar >> $L/AG300_Sonar.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 300 --num-cpus 1 --folds 5 --tag _medium300 --datasets Glass >> $L/AG300_Glass.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 300 --num-cpus 1 --folds 5 --tag _medium300 --datasets Ecoli >> $L/AG300_Ecoli.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 300 --num-cpus 1 --folds 5 --tag _medium300 --datasets Horse >> $L/AG300_Horse.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 300 --num-cpus 1 --folds 5 --tag _medium300 --datasets Heart >> $L/AG300_Heart.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 300 --num-cpus 1 --folds 5 --tag _medium300 --datasets Haberman >> $L/AG300_Haberman.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium60 --datasets German >> $L/AG_medium60_German.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium60 --datasets Pima >> $L/AG_medium60_Pima.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium60 --datasets WDBC >> $L/AG_medium60_WDBC.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium60 --datasets Ionosphere >> $L/AG_medium60_Ionosphere.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium60 --datasets Sonar >> $L/AG_medium60_Sonar.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium60 --datasets Glass >> $L/AG_medium60_Glass.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium60 --datasets Ecoli >> $L/AG_medium60_Ecoli.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium60 --datasets Horse >> $L/AG_medium60_Horse.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium60 --datasets Heart >> $L/AG_medium60_Heart.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium60 --datasets Haberman >> $L/AG_medium60_Haberman.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset best_quality --num-cpus 1 --folds 5 --tag _best60 --datasets German >> $L/AG_best60_German.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset best_quality --num-cpus 1 --folds 5 --tag _best60 --datasets Pima >> $L/AG_best60_Pima.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset best_quality --num-cpus 1 --folds 5 --tag _best60 --datasets WDBC >> $L/AG_best60_WDBC.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset best_quality --num-cpus 1 --folds 5 --tag _best60 --datasets Ionosphere >> $L/AG_best60_Ionosphere.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset best_quality --num-cpus 1 --folds 5 --tag _best60 --datasets Sonar >> $L/AG_best60_Sonar.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset best_quality --num-cpus 1 --folds 5 --tag _best60 --datasets Glass >> $L/AG_best60_Glass.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset best_quality --num-cpus 1 --folds 5 --tag _best60 --datasets Ecoli >> $L/AG_best60_Ecoli.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset best_quality --num-cpus 1 --folds 5 --tag _best60 --datasets Horse >> $L/AG_best60_Horse.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset best_quality --num-cpus 1 --folds 5 --tag _best60 --datasets Heart >> $L/AG_best60_Heart.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 60 --preset best_quality --num-cpus 1 --folds 5 --tag _best60 --datasets Haberman >> $L/AG_best60_Haberman.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 30 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium30 --datasets German >> $L/AG_medium30_German.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 30 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium30 --datasets Pima >> $L/AG_medium30_Pima.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 30 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium30 --datasets WDBC >> $L/AG_medium30_WDBC.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 30 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium30 --datasets Ionosphere >> $L/AG_medium30_Ionosphere.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 30 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium30 --datasets Sonar >> $L/AG_medium30_Sonar.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 30 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium30 --datasets Glass >> $L/AG_medium30_Glass.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 30 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium30 --datasets Ecoli >> $L/AG_medium30_Ecoli.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 30 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium30 --datasets Horse >> $L/AG_medium30_Horse.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 30 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium30 --datasets Heart >> $L/AG_medium30_Heart.log 2>&1
+$PYAG run_automl.py --method AutoGluon --time-limit 30 --preset medium_quality --num-cpus 1 --folds 5 --tag _medium30 --datasets Haberman >> $L/AG_medium30_Haberman.log 2>&1

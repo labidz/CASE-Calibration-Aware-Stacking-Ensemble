@@ -1,0 +1,28 @@
+\begin{table}[t]
+\caption{Handling of categorical features by each learner. Nominal: categorical features with more
+than two levels; binary categorical features are coded 0/1 for every learner. All encoders are fitted
+on the training part of each fold; missing categorical values are first imputed with the training mode.
+In the main analysis (integer codes) no learner receives a categorical-feature declaration, so the four
+tree ensembles treat the integer codes of a nominal feature as numeric values and split them by
+thresholds; the sensitivity analysis (Table~\ref{tab:encoding}) replaces the codes by one-hot columns or
+by each library's native categorical handling.}\label{tab:catdecl}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}l>{\raggedright\arraybackslash}p{2.5cm}>{\raggedright\arraybackslash}p{4.1cm}>{\raggedright\arraybackslash}p{3.1cm}@{}}
+\toprule
+Learner & Nominal features & Declared as categorical? & Level unseen in training \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Main analysis}} \\
+LR, SVM, kNN, MLP & one-hot indicators & -- (indicator columns) & all indicators 0 \\
+RF & integer code, numeric & no & code $-1$ (below all seen codes) \\
+XGBoost & integer code, numeric & no & code $-1$ \\
+LightGBM & integer code, numeric & no & code $-1$ \\
+CatBoost & integer code, numeric & no (\texttt{cat\_features} not set) & code $-1$ \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Sensitivity analysis, native handling}} \\
+XGBoost & integer code & yes: \texttt{enable\_categorical=True}, \texttt{feature\_types="c"} & missing (NaN) \\
+LightGBM & integer code & yes: \texttt{categorical\_feature} & missing (NaN) \\
+CatBoost & integer code (cast to int) & yes: \texttt{cat\_features} & code $-1$, a level unseen in training \\
+RF & one-hot indicators & no native support in scikit-learn~1.9.1 & all indicators 0 \\
+\botrule
+\end{tabular*}
+\end{table}
