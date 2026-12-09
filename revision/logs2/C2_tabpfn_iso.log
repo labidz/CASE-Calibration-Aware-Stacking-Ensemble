@@ -1,0 +1,640 @@
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Haberman rep0 fold0 acc=0.758 [20.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Haberman rep0 fold1 acc=0.721 [1.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Haberman rep0 fold2 acc=0.754 [1.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Haberman rep0 fold3 acc=0.689 [1.8s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Haberman rep0 fold4 acc=0.754 [1.8s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Haberman rep1 fold0 acc=0.677 [1.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Haberman rep1 fold1 acc=0.738 [1.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Haberman rep1 fold2 acc=0.754 [1.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Haberman rep1 fold3 acc=0.787 [1.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Haberman rep1 fold4 acc=0.803 [1.5s]
+/home/claude/work/code2/run_automl.py:94: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Haberman.pkl'>
+  pickle.dump(res, open(fn, "wb"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE TabPFN Haberman
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Heart rep0 fold0 acc=0.902 [2.1s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Heart rep0 fold1 acc=0.885 [2.1s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Heart rep0 fold2 acc=0.770 [2.3s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Heart rep0 fold3 acc=0.833 [2.2s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Heart rep0 fold4 acc=0.883 [2.2s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Heart rep1 fold0 acc=0.852 [2.2s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Heart rep1 fold1 acc=0.820 [2.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Heart rep1 fold2 acc=0.885 [2.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Heart rep1 fold3 acc=0.833 [2.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Heart rep1 fold4 acc=0.933 [2.2s]
+/home/claude/work/code2/run_automl.py:94: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Heart.pkl'>
+  pickle.dump(res, open(fn, "wb"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE TabPFN Heart
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Horse rep0 fold0 acc=0.833 [1.9s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Horse rep0 fold1 acc=0.867 [2.0s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Horse rep0 fold2 acc=0.783 [2.0s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Horse rep0 fold3 acc=0.817 [2.0s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Horse rep0 fold4 acc=0.900 [1.9s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Horse rep1 fold0 acc=0.800 [2.0s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Horse rep1 fold1 acc=0.883 [2.2s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Horse rep1 fold2 acc=0.833 [2.1s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Horse rep1 fold3 acc=0.867 [1.8s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Horse rep1 fold4 acc=0.850 [1.9s]
+/home/claude/work/code2/run_automl.py:94: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Horse.pkl'>
+  pickle.dump(res, open(fn, "wb"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE TabPFN Horse
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Sonar rep0 fold0 acc=0.810 [1.8s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Sonar rep0 fold1 acc=0.833 [1.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Sonar rep0 fold2 acc=0.833 [1.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Sonar rep0 fold3 acc=0.927 [1.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Sonar rep0 fold4 acc=0.854 [1.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Sonar rep1 fold0 acc=0.667 [1.7s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Sonar rep1 fold1 acc=0.857 [1.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Sonar rep1 fold2 acc=0.905 [1.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Sonar rep1 fold3 acc=0.878 [1.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Sonar rep1 fold4 acc=0.902 [1.6s]
+/home/claude/work/code2/run_automl.py:94: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Sonar.pkl'>
+  pickle.dump(res, open(fn, "wb"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE TabPFN Sonar
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Glass rep0 fold0 acc=0.674 [1.3s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Glass rep0 fold1 acc=0.698 [1.3s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Glass rep0 fold2 acc=0.791 [1.3s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Glass rep0 fold3 acc=0.814 [1.3s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Glass rep0 fold4 acc=0.714 [1.3s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Glass rep1 fold0 acc=0.674 [1.2s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Glass rep1 fold1 acc=0.651 [1.3s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Glass rep1 fold2 acc=0.674 [1.3s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Glass rep1 fold3 acc=0.674 [1.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Glass rep1 fold4 acc=0.762 [1.3s]
+/home/claude/work/code2/run_automl.py:94: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Glass.pkl'>
+  pickle.dump(res, open(fn, "wb"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE TabPFN Glass
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ecoli rep0 fold0 acc=0.776 [2.3s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ecoli rep0 fold1 acc=0.851 [2.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ecoli rep0 fold2 acc=0.879 [2.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ecoli rep0 fold3 acc=0.894 [2.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ecoli rep0 fold4 acc=0.879 [2.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ecoli rep1 fold0 acc=0.910 [2.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ecoli rep1 fold1 acc=0.821 [2.3s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ecoli rep1 fold2 acc=0.879 [1.9s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ecoli rep1 fold3 acc=0.848 [2.0s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ecoli rep1 fold4 acc=0.864 [2.0s]
+/home/claude/work/code2/run_automl.py:94: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ecoli.pkl'>
+  pickle.dump(res, open(fn, "wb"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE TabPFN Ecoli
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ionosphere rep0 fold0 acc=0.986 [2.7s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ionosphere rep0 fold1 acc=0.929 [2.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ionosphere rep0 fold2 acc=0.914 [2.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ionosphere rep0 fold3 acc=0.971 [2.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ionosphere rep0 fold4 acc=0.943 [2.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ionosphere rep1 fold0 acc=1.000 [2.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ionosphere rep1 fold1 acc=0.900 [2.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ionosphere rep1 fold2 acc=0.986 [2.7s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ionosphere rep1 fold3 acc=0.929 [2.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Ionosphere rep1 fold4 acc=0.929 [2.4s]
+/home/claude/work/code2/run_automl.py:94: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Ionosphere.pkl'>
+  pickle.dump(res, open(fn, "wb"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE TabPFN Ionosphere
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN WDBC rep0 fold0 acc=0.982 [4.7s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN WDBC rep0 fold1 acc=0.965 [5.1s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN WDBC rep0 fold2 acc=0.956 [4.7s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN WDBC rep0 fold3 acc=0.982 [4.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN WDBC rep0 fold4 acc=0.982 [4.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN WDBC rep1 fold0 acc=0.965 [4.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN WDBC rep1 fold1 acc=0.956 [4.8s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN WDBC rep1 fold2 acc=0.965 [4.9s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN WDBC rep1 fold3 acc=0.991 [4.7s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN WDBC rep1 fold4 acc=0.991 [4.8s]
+/home/claude/work/code2/run_automl.py:94: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_WDBC.pkl'>
+  pickle.dump(res, open(fn, "wb"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE TabPFN WDBC
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Pima rep0 fold0 acc=0.766 [7.0s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Pima rep0 fold1 acc=0.786 [6.7s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Pima rep0 fold2 acc=0.766 [6.8s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Pima rep0 fold3 acc=0.765 [6.9s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Pima rep0 fold4 acc=0.752 [6.9s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Pima rep1 fold0 acc=0.773 [7.1s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Pima rep1 fold1 acc=0.760 [7.0s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Pima rep1 fold2 acc=0.792 [7.5s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Pima rep1 fold3 acc=0.765 [7.8s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN Pima rep1 fold4 acc=0.725 [7.0s]
+/home/claude/work/code2/run_automl.py:94: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_Pima.pkl'>
+  pickle.dump(res, open(fn, "wb"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE TabPFN Pima
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN German rep0 fold0 acc=0.775 [11.0s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN German rep0 fold1 acc=0.770 [10.8s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN German rep0 fold2 acc=0.775 [10.8s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN German rep0 fold3 acc=0.765 [10.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN German rep0 fold4 acc=0.805 [10.8s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN German rep1 fold0 acc=0.745 [10.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN German rep1 fold1 acc=0.790 [10.6s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN German rep1 fold2 acc=0.765 [11.4s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN German rep1 fold3 acc=0.790 [10.7s]
+/home/claude/venv_ag/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py:1446: UserWarning: torch.utils.checkpoint: the use_reentrant parameter should be passed explicitly. Starting in PyTorch 2.9, calling checkpoint without use_reentrant will raise an exception. use_reentrant=False is recommended, but if you need to preserve the current default behavior, you can pass use_reentrant=True. Refer to docs for more details on the differences between the two variants.
+  return fn(*args, **kwargs)
+/home/claude/work/code2/run_automl.py:91: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl.partial.tmp'>
+  pickle.dump(res, open(part + ".tmp", "wb")); os.replace(part + ".tmp", part)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+  TabPFN German rep1 fold4 acc=0.755 [10.1s]
+/home/claude/work/code2/run_automl.py:94: ResourceWarning: unclosed file <_io.BufferedWriter name='/home/claude/work/results2/automl_TabPFN_iso_German.pkl'>
+  pickle.dump(res, open(fn, "wb"))
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+DONE TabPFN German

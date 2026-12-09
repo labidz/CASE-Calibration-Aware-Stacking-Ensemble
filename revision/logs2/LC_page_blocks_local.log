@@ -1,0 +1,16 @@
+  lcurve page_blocks rep0 n=250 skipped: a class has fewer than 3 training rows
+  lcurve page_blocks    rep0 n=500   [   4.6s]
+  lcurve page_blocks    rep0 n=1000  [   9.5s]
+  lcurve page_blocks    rep0 n=2000  [  18.9s]
+  lcurve page_blocks    rep0 n=4000  [  15.7s]
+  lcurve page_blocks rep1 n=250 skipped: a class has fewer than 3 training rows
+  lcurve page_blocks    rep1 n=500   [   4.4s]
+  lcurve page_blocks    rep1 n=1000  [   5.7s]
+  lcurve page_blocks    rep1 n=2000  [   7.9s]
+  lcurve page_blocks    rep1 n=4000  [  13.7s]
+  lcurve page_blocks rep2 n=250 skipped: a class has fewer than 3 training rows
+  lcurve page_blocks    rep2 n=500   [   4.1s]
+  lcurve page_blocks    rep2 n=1000  [   6.7s]
+  lcurve page_blocks    rep2 n=2000  [   7.8s]
+  lcurve page_blocks    rep2 n=4000  [  13.7s]
+DONE page_blocks

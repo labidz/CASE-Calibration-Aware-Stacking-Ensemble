@@ -1,0 +1,11 @@
+  contraceptive_method   A rep0 fold0 [   5.1s] best=CatBoost
+  contraceptive_method   A rep0 fold1 [   4.6s] best=CatBoost
+  contraceptive_method   A rep0 fold2 [   6.7s] best=RF
+  contraceptive_method   A rep0 fold3 [   9.8s] best=CatBoost
+  contraceptive_method   A rep0 fold4 [   9.5s] best=RF
+  contraceptive_method   A rep1 fold0 [   5.0s] best=CatBoost
+  contraceptive_method   A rep1 fold1 [   3.9s] best=CatBoost
+  contraceptive_method   A rep1 fold2 [   4.1s] best=RF
+  contraceptive_method   A rep1 fold3 [   4.3s] best=CatBoost
+  contraceptive_method   A rep1 fold4 [   4.6s] best=RF
+DONE contraceptive_method A in 58s

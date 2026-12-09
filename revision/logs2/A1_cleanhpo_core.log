@@ -1,0 +1,71 @@
+  clean-HPO core Haberman     fold0 [  24.3s]
+  clean-HPO core Haberman     fold1 [  23.7s]
+  clean-HPO core Haberman     fold2 [  25.4s]
+  clean-HPO core Haberman     fold3 [  25.3s]
+  clean-HPO core Haberman     fold4 [  23.5s]
+DONE Haberman
+  clean-HPO core Heart        fold0 [  34.8s]
+  clean-HPO core Heart        fold1 [  35.8s]
+  clean-HPO core Heart        fold2 [  39.6s]
+  clean-HPO core Heart        fold3 [  47.1s]
+  clean-HPO core Heart        fold4 [  35.5s]
+DONE Heart
+  clean-HPO core Horse        fold0 [  38.0s]
+  clean-HPO core Horse        fold1 [  58.9s]
+  clean-HPO core Horse        fold2 [  62.8s]
+  clean-HPO core Horse        fold3 [  38.1s]
+  clean-HPO core Horse        fold4 [  37.0s]
+DONE Horse
+  clean-HPO core Glass        fold0 [  64.9s]
+  clean-HPO core Glass        fold1 [  65.4s]
+  clean-HPO core Glass        fold2 [  67.8s]
+  clean-HPO core Glass        fold3 [  67.9s]
+  clean-HPO core Glass        fold4 [  68.6s]
+DONE Glass
+  clean-HPO core Ecoli        fold0 [  53.7s]
+  clean-HPO core Ecoli        fold1 [  54.1s]
+  clean-HPO core Ecoli        fold2 [  55.6s]
+  clean-HPO core Ecoli        fold3 [  54.4s]
+  clean-HPO core Ecoli        fold4 [  54.1s]
+DONE Ecoli
+  clean-HPO core Ionosphere   fold0 [  86.4s]
+  clean-HPO core Ionosphere   fold1 [  89.1s]
+  clean-HPO core Ionosphere   fold2 [  86.9s]
+  clean-HPO core Ionosphere   fold3 [  94.8s]
+  clean-HPO core Ionosphere   fold4 [  94.1s]
+DONE Ionosphere
+  clean-HPO core Pima         fold0 [  47.4s]
+  clean-HPO core Pima         fold1 [  45.1s]
+  clean-HPO core Pima         fold2 [  44.6s]
+  clean-HPO core Pima         fold3 [  44.7s]
+  clean-HPO core Pima         fold4 [  46.1s]
+DONE Pima
+  clean-HPO core German       fold0 [  52.1s]
+  clean-HPO core German       fold1 [  50.6s]
+  clean-HPO core German       fold2 [  50.8s]
+  clean-HPO core German       fold3 [  49.8s]
+  clean-HPO core German       fold4 [  48.5s]
+DONE German
+  clean-HPO core WDBC         fold0 [ 140.7s]
+  clean-HPO core WDBC         fold1 [ 138.9s]
+  clean-HPO core WDBC         fold2 [ 142.2s]
+skip Haberman
+skip Heart
+skip Horse
+skip Glass
+skip Ecoli
+skip Ionosphere
+skip Pima
+skip German
+  clean-HPO core WDBC         fold0 [ 283.0s]
+  clean-HPO core WDBC         fold1 [ 200.0s]
+  clean-HPO core WDBC         fold2 [ 212.8s]
+  clean-HPO core WDBC         fold3 [ 198.1s]
+  clean-HPO core WDBC         fold4 [ 214.0s]
+DONE WDBC
+  clean-HPO core Sonar        fold0 [ 177.4s]
+  clean-HPO core Sonar        fold1 [ 175.8s]
+  clean-HPO core Sonar        fold2 [ 154.3s]
+  clean-HPO core Sonar        fold3 [ 171.8s]
+  clean-HPO core Sonar        fold4 [ 194.2s]
+DONE Sonar
