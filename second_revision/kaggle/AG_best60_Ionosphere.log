@@ -1,0 +1,6 @@
+  AutoGluon Ionosphere rep0 fold0 acc=0.930 [64.2s]
+  AutoGluon Ionosphere rep0 fold1 acc=0.957 [61.1s]
+  AutoGluon Ionosphere rep0 fold2 acc=0.914 [60.6s]
+  AutoGluon Ionosphere rep0 fold3 acc=0.957 [60.6s]
+  AutoGluon Ionosphere rep0 fold4 acc=0.929 [61.0s]
+DONE AutoGluon Ionosphere

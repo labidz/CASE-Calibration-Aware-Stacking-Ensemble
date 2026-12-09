@@ -1,0 +1,15 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  lcurve spambase       rep0 n=250   [   6.7s]
+  lcurve spambase       rep0 n=500   [   9.4s]
+  lcurve spambase       rep0 n=1000  [  13.5s]
+  lcurve spambase       rep0 n=2000  [  20.6s]
+  lcurve spambase       rep1 n=250   [   7.1s]
+  lcurve spambase       rep1 n=500   [   9.6s]
+  lcurve spambase       rep1 n=1000  [  13.7s]
+  lcurve spambase       rep1 n=2000  [  20.2s]
+  lcurve spambase       rep2 n=250   [   6.6s]
+  lcurve spambase       rep2 n=500   [   9.1s]
+  lcurve spambase       rep2 n=1000  [  13.4s]
+  lcurve spambase       rep2 n=2000  [  20.5s]
+DONE spambase

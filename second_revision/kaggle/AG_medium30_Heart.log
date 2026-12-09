@@ -1,0 +1,6 @@
+  AutoGluon Heart rep0 fold0 acc=0.869 [24.0s]
+  AutoGluon Heart rep0 fold1 acc=0.869 [16.8s]
+  AutoGluon Heart rep0 fold2 acc=0.770 [15.3s]
+  AutoGluon Heart rep0 fold3 acc=0.783 [15.0s]
+  AutoGluon Heart rep0 fold4 acc=0.783 [10.5s]
+DONE AutoGluon Heart

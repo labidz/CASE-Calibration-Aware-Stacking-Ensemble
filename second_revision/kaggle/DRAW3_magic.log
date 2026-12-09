@@ -1,0 +1,8 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  magic                  A rep0 fold0 [  56.8s] best=CatBoost
+  magic                  A rep0 fold1 [  51.3s] best=CatBoost
+  magic                  A rep0 fold2 [  53.7s] best=CatBoost
+  magic                  A rep0 fold3 [  46.6s] best=CatBoost
+  magic                  A rep0 fold4 [  55.1s] best=CatBoost
+DONE magic A in 264s

@@ -1,0 +1,11 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+Traceback (most recent call last):
+  File "/tmp/b/code2/run_bench.py", line 102, in <module>
+    r = run_dataset(d, a.protocol, a.repeats, a.save_oof)
+  File "/tmp/b/code2/run_bench.py", line 28, in run_dataset
+    K = int(y.max()) + 1
+            ~~~~~^^
+  File "/tmp/v1/lib/python3.13/site-packages/numpy/_core/_methods.py", line 41, in _amax
+    return umr_maximum(a, axis, None, out, keepdims, initial, where)
+ValueError: zero-size array to reduction operation maximum which has no identity

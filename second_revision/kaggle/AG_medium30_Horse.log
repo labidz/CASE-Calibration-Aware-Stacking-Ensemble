@@ -1,0 +1,6 @@
+  AutoGluon Horse rep0 fold0 acc=0.783 [26.7s]
+  AutoGluon Horse rep0 fold1 acc=0.767 [18.2s]
+  AutoGluon Horse rep0 fold2 acc=0.750 [18.5s]
+  AutoGluon Horse rep0 fold3 acc=0.767 [19.1s]
+  AutoGluon Horse rep0 fold4 acc=0.883 [17.5s]
+DONE AutoGluon Horse

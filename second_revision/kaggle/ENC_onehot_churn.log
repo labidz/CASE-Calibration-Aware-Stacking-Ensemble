@@ -1,0 +1,13 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  churn                  A rep0 fold0 [  34.6s] best=CatBoost
+  churn                  A rep0 fold1 [  35.4s] best=CatBoost
+  churn                  A rep0 fold2 [  34.8s] best=CatBoost
+  churn                  A rep0 fold3 [  34.5s] best=CatBoost
+  churn                  A rep0 fold4 [  34.6s] best=CatBoost
+  churn                  A rep1 fold0 [  34.4s] best=CatBoost
+  churn                  A rep1 fold1 [  34.6s] best=CatBoost
+  churn                  A rep1 fold2 [  35.4s] best=CatBoost
+  churn                  A rep1 fold3 [  35.2s] best=CatBoost
+  churn                  A rep1 fold4 [  35.0s] best=CatBoost
+DONE churn A in 349s

@@ -1,0 +1,6 @@
+  AutoGluon Ecoli rep0 fold0 acc=0.821 [23.5s]
+  AutoGluon Ecoli rep0 fold1 acc=0.881 [15.8s]
+  AutoGluon Ecoli rep0 fold2 acc=0.879 [15.8s]
+  AutoGluon Ecoli rep0 fold3 acc=0.909 [20.6s]
+  AutoGluon Ecoli rep0 fold4 acc=0.833 [15.4s]
+DONE AutoGluon Ecoli

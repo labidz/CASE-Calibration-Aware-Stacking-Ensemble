@@ -1,0 +1,6 @@
+  AutoGluon Glass rep0 fold0 acc=0.791 [26.3s]
+  AutoGluon Glass rep0 fold1 acc=0.744 [18.9s]
+  AutoGluon Glass rep0 fold2 acc=0.674 [19.4s]
+  AutoGluon Glass rep0 fold3 acc=0.814 [20.2s]
+  AutoGluon Glass rep0 fold4 acc=0.833 [19.6s]
+DONE AutoGluon Glass

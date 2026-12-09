@@ -1,0 +1,8 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  phoneme                A rep0 fold0 [  39.6s] best=CatBoost
+  phoneme                A rep0 fold1 [  36.8s] best=RF
+  phoneme                A rep0 fold2 [  36.1s] best=CatBoost
+  phoneme                A rep0 fold3 [  35.6s] best=RF
+  phoneme                A rep0 fold4 [  35.5s] best=RF
+DONE phoneme A in 184s

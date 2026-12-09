@@ -1,0 +1,28 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  Horse                  A rep0 fold0 [   7.3s] best=RF
+  Horse                  A rep0 fold1 [   6.9s] best=RF
+  Horse                  A rep0 fold2 [   6.9s] best=SVM
+  Horse                  A rep0 fold3 [   6.5s] best=RF
+  Horse                  A rep0 fold4 [   6.5s] best=RF
+  Horse                  A rep1 fold0 [   6.6s] best=LR
+  Horse                  A rep1 fold1 [   6.9s] best=RF
+  Horse                  A rep1 fold2 [   6.8s] best=SVM
+  Horse                  A rep1 fold3 [   6.9s] best=RF
+  Horse                  A rep1 fold4 [   7.0s] best=RF
+  Horse                  A rep2 fold0 [   6.9s] best=RF
+  Horse                  A rep2 fold1 [   6.6s] best=SVM
+  Horse                  A rep2 fold2 [   7.0s] best=RF
+  Horse                  A rep2 fold3 [   6.6s] best=SVM
+  Horse                  A rep2 fold4 [   6.5s] best=RF
+  Horse                  A rep3 fold0 [   6.8s] best=RF
+  Horse                  A rep3 fold1 [   6.7s] best=RF
+  Horse                  A rep3 fold2 [   6.6s] best=SVM
+  Horse                  A rep3 fold3 [   7.0s] best=RF
+  Horse                  A rep3 fold4 [   7.1s] best=RF
+  Horse                  A rep4 fold0 [   6.9s] best=RF
+  Horse                  A rep4 fold1 [   7.0s] best=RF
+  Horse                  A rep4 fold2 [   6.9s] best=RF
+  Horse                  A rep4 fold3 [   6.6s] best=RF
+  Horse                  A rep4 fold4 [   6.5s] best=RF
+DONE Horse A in 170s

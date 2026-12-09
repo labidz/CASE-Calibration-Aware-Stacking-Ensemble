@@ -1,0 +1,6 @@
+  AutoGluon WDBC rep0 fold0 acc=0.982 [64.2s]
+  AutoGluon WDBC rep0 fold1 acc=0.939 [60.9s]
+  AutoGluon WDBC rep0 fold2 acc=0.974 [61.0s]
+  AutoGluon WDBC rep0 fold3 acc=0.974 [62.7s]
+  AutoGluon WDBC rep0 fold4 acc=0.973 [61.7s]
+DONE AutoGluon WDBC

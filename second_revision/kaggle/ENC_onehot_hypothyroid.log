@@ -1,0 +1,13 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  hypothyroid            A rep0 fold0 [  12.4s] best=CatBoost
+  hypothyroid            A rep0 fold1 [  12.5s] best=CatBoost
+  hypothyroid            A rep0 fold2 [  12.5s] best=CatBoost
+  hypothyroid            A rep0 fold3 [  12.6s] best=CatBoost
+  hypothyroid            A rep0 fold4 [  12.6s] best=CatBoost
+  hypothyroid            A rep1 fold0 [  13.4s] best=CatBoost
+  hypothyroid            A rep1 fold1 [  12.8s] best=CatBoost
+  hypothyroid            A rep1 fold2 [  12.8s] best=CatBoost
+  hypothyroid            A rep1 fold3 [  12.9s] best=CatBoost
+  hypothyroid            A rep1 fold4 [  12.5s] best=CatBoost
+DONE hypothyroid A in 127s

@@ -1,0 +1,6 @@
+  AutoGluon German rep0 fold0 acc=0.730 [44.2s]
+  AutoGluon German rep0 fold1 acc=0.720 [23.4s]
+  AutoGluon German rep0 fold2 acc=0.765 [28.7s]
+  AutoGluon German rep0 fold3 acc=0.765 [32.2s]
+  AutoGluon German rep0 fold4 acc=0.795 [27.9s]
+DONE AutoGluon German

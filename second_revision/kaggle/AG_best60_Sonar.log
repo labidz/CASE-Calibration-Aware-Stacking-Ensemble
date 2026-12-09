@@ -1,0 +1,6 @@
+  AutoGluon Sonar rep0 fold0 acc=0.786 [65.7s]
+  AutoGluon Sonar rep0 fold1 acc=0.905 [60.9s]
+  AutoGluon Sonar rep0 fold2 acc=0.738 [60.8s]
+  AutoGluon Sonar rep0 fold3 acc=0.902 [61.1s]
+  AutoGluon Sonar rep0 fold4 acc=0.927 [60.9s]
+DONE AutoGluon Sonar

@@ -1,0 +1,6 @@
+  AutoGluon Haberman rep0 fold0 acc=0.758 [19.4s]
+  AutoGluon Haberman rep0 fold1 acc=0.623 [12.1s]
+  AutoGluon Haberman rep0 fold2 acc=0.721 [11.1s]
+  AutoGluon Haberman rep0 fold3 acc=0.738 [12.7s]
+  AutoGluon Haberman rep0 fold4 acc=0.607 [10.8s]
+DONE AutoGluon Haberman

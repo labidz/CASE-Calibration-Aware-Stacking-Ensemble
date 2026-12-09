@@ -1,0 +1,6 @@
+  AutoGluon Pima rep0 fold0 acc=0.721 [38.5s]
+  AutoGluon Pima rep0 fold1 acc=0.799 [14.1s]
+  AutoGluon Pima rep0 fold2 acc=0.773 [13.7s]
+  AutoGluon Pima rep0 fold3 acc=0.778 [13.5s]
+  AutoGluon Pima rep0 fold4 acc=0.739 [13.7s]
+DONE AutoGluon Pima

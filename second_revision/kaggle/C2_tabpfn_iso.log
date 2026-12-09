@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/tmp/b/code2/run_automl.py", line 85, in <module>
+    P = run_tabpfn(X.iloc[tr], y[tr], X.iloc[te], cats, X, K)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/b/code2/run_automl.py", line 25, in run_tabpfn
+    from tabpfn import TabPFNClassifier
+  File "/tmp/vag/lib/python3.12/site-packages/tabpfn/__init__.py", line 1, in <module>
+    from tabpfn.scripts.transformer_prediction_interface import TabPFNClassifier
+  File "/tmp/vag/lib/python3.12/site-packages/tabpfn/scripts/transformer_prediction_interface.py", line 20, in <module>
+    from tabpfn.scripts.model_builder import load_model, load_model_only_inference
+  File "/tmp/vag/lib/python3.12/site-packages/tabpfn/scripts/model_builder.py", line 4, in <module>
+    from tabpfn.transformer import TransformerModel
+  File "/tmp/vag/lib/python3.12/site-packages/tabpfn/transformer.py", line 9, in <module>
+    from tabpfn.layer import TransformerEncoderLayer, _get_activation_fn
+  File "/tmp/vag/lib/python3.12/site-packages/tabpfn/layer.py", line 5, in <module>
+    from torch.nn.modules.transformer import _get_activation_fn, Module, Tensor, Optional, MultiheadAttention, Linear, Dropout, LayerNorm
+ImportError: cannot import name 'Optional' from 'torch.nn.modules.transformer' (/tmp/vag/lib/python3.12/site-packages/torch/nn/modules/transformer.py)

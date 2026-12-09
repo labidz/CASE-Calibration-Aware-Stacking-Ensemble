@@ -1,0 +1,15 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  lcurve hypothyroid    rep0 n=250   [   4.9s]
+  lcurve hypothyroid    rep0 n=500   [   6.7s]
+  lcurve hypothyroid    rep0 n=1000  [   7.8s]
+  lcurve hypothyroid    rep0 n=2000  [   8.8s]
+  lcurve hypothyroid    rep1 n=250   [   3.7s]
+  lcurve hypothyroid    rep1 n=500   [   4.2s]
+  lcurve hypothyroid    rep1 n=1000  [   7.6s]
+  lcurve hypothyroid    rep1 n=2000  [   9.8s]
+  lcurve hypothyroid    rep2 n=250   [   4.9s]
+  lcurve hypothyroid    rep2 n=500   [   4.2s]
+  lcurve hypothyroid    rep2 n=1000  [   5.0s]
+  lcurve hypothyroid    rep2 n=2000  [   6.3s]
+DONE hypothyroid

@@ -1,0 +1,21 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  lcurve magic          rep0 n=250   [   6.1s]
+  lcurve magic          rep0 n=500   [   7.8s]
+  lcurve magic          rep0 n=1000  [  10.3s]
+  lcurve magic          rep0 n=2000  [  14.8s]
+  lcurve magic          rep0 n=4000  [  26.4s]
+  lcurve magic          rep0 n=8000  [  62.0s]
+  lcurve magic          rep1 n=250   [   6.0s]
+  lcurve magic          rep1 n=500   [   8.0s]
+  lcurve magic          rep1 n=1000  [  10.5s]
+  lcurve magic          rep1 n=2000  [  15.3s]
+  lcurve magic          rep1 n=4000  [  26.3s]
+  lcurve magic          rep1 n=8000  [  64.3s]
+  lcurve magic          rep2 n=250   [   6.2s]
+  lcurve magic          rep2 n=500   [   8.3s]
+  lcurve magic          rep2 n=1000  [  10.8s]
+  lcurve magic          rep2 n=2000  [  15.0s]
+  lcurve magic          rep2 n=4000  [  25.5s]
+  lcurve magic          rep2 n=8000  [  61.4s]
+DONE magic

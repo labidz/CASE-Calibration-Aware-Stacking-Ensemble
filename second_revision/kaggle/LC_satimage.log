@@ -1,0 +1,18 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  lcurve satimage       rep0 n=250   [  14.3s]
+  lcurve satimage       rep0 n=500   [  18.4s]
+  lcurve satimage       rep0 n=1000  [  25.2s]
+  lcurve satimage       rep0 n=2000  [  34.4s]
+  lcurve satimage       rep0 n=4000  [  52.0s]
+  lcurve satimage       rep1 n=250   [  13.8s]
+  lcurve satimage       rep1 n=500   [  18.7s]
+  lcurve satimage       rep1 n=1000  [  25.4s]
+  lcurve satimage       rep1 n=2000  [  34.8s]
+  lcurve satimage       rep1 n=4000  [  51.8s]
+  lcurve satimage       rep2 n=250   [  14.5s]
+  lcurve satimage       rep2 n=500   [  18.7s]
+  lcurve satimage       rep2 n=1000  [  25.4s]
+  lcurve satimage       rep2 n=2000  [  35.4s]
+  lcurve satimage       rep2 n=4000  [  52.9s]
+DONE satimage

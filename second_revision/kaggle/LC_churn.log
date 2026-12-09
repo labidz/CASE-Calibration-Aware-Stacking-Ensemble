@@ -1,0 +1,15 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  lcurve churn          rep0 n=250   [   7.0s]
+  lcurve churn          rep0 n=500   [   6.3s]
+  lcurve churn          rep0 n=1000  [   8.8s]
+  lcurve churn          rep0 n=2000  [  16.7s]
+  lcurve churn          rep1 n=250   [   6.9s]
+  lcurve churn          rep1 n=500   [   8.8s]
+  lcurve churn          rep1 n=1000  [   9.7s]
+  lcurve churn          rep1 n=2000  [  15.1s]
+  lcurve churn          rep2 n=250   [   4.2s]
+  lcurve churn          rep2 n=500   [   5.5s]
+  lcurve churn          rep2 n=1000  [   7.3s]
+  lcurve churn          rep2 n=2000  [  10.6s]
+DONE churn

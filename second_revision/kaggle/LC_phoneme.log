@@ -1,0 +1,18 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  lcurve phoneme        rep0 n=250   [   4.9s]
+  lcurve phoneme        rep0 n=500   [   6.3s]
+  lcurve phoneme        rep0 n=1000  [   7.9s]
+  lcurve phoneme        rep0 n=2000  [  11.2s]
+  lcurve phoneme        rep0 n=4000  [  19.6s]
+  lcurve phoneme        rep1 n=250   [   4.9s]
+  lcurve phoneme        rep1 n=500   [   6.1s]
+  lcurve phoneme        rep1 n=1000  [   7.8s]
+  lcurve phoneme        rep1 n=2000  [  10.8s]
+  lcurve phoneme        rep1 n=4000  [  19.0s]
+  lcurve phoneme        rep2 n=250   [   5.0s]
+  lcurve phoneme        rep2 n=500   [   6.3s]
+  lcurve phoneme        rep2 n=1000  [   7.9s]
+  lcurve phoneme        rep2 n=2000  [  10.8s]
+  lcurve phoneme        rep2 n=4000  [  19.2s]
+DONE phoneme

@@ -1,0 +1,28 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+  German                 A rep0 fold0 [  16.6s] best=RF
+  German                 A rep0 fold1 [  16.5s] best=RF
+  German                 A rep0 fold2 [  16.3s] best=RF
+  German                 A rep0 fold3 [  16.3s] best=RF
+  German                 A rep0 fold4 [  16.7s] best=RF
+  German                 A rep1 fold0 [  16.5s] best=RF
+  German                 A rep1 fold1 [  16.0s] best=RF
+  German                 A rep1 fold2 [  15.9s] best=RF
+  German                 A rep1 fold3 [  16.2s] best=RF
+  German                 A rep1 fold4 [  15.4s] best=RF
+  German                 A rep2 fold0 [  15.9s] best=RF
+  German                 A rep2 fold1 [  15.6s] best=RF
+  German                 A rep2 fold2 [  16.0s] best=RF
+  German                 A rep2 fold3 [  16.3s] best=RF
+  German                 A rep2 fold4 [  15.9s] best=RF
+  German                 A rep3 fold0 [  16.1s] best=RF
+  German                 A rep3 fold1 [  16.1s] best=RF
+  German                 A rep3 fold2 [  16.0s] best=RF
+  German                 A rep3 fold3 [  15.9s] best=CatBoost
+  German                 A rep3 fold4 [  15.8s] best=RF
+  German                 A rep4 fold0 [  15.7s] best=RF
+  German                 A rep4 fold1 [  16.1s] best=CatBoost
+  German                 A rep4 fold2 [  15.9s] best=RF
+  German                 A rep4 fold3 [  15.5s] best=RF
+  German                 A rep4 fold4 [  15.9s] best=LR
+DONE German A in 401s
